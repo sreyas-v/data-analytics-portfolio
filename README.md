@@ -2,45 +2,40 @@
 
 Welcome to my Data Analytics Portfolio!
 
-I am currently building my skills in data analysis and working on projects using:
+I am an aspiring Data Analyst focused on developing practical skills in data analysis, business intelligence, and data-driven decision-making.
 
-* SQL
-* Excel
-* Python
-* Power BI
+## Technical Skills
 
-## About Me
+- **SQL:** PostgreSQL, data cleaning, data quality checks, exploratory analysis and business analysis
+- **Microsoft Excel:** Data cleaning, formulas, PivotTables and charts
+- **Power BI:** Data modelling, DAX, dashboards and reporting
+- **Python:** Data analysis and data manipulation
 
-I am an aspiring Data Analyst, currently focused on developing strong skills in data cleaning, analysis, visualization, and problem-solving.
+## Portfolio Projects
 
-## Projects
+### Project 1 – Canadian Wholesale Sales & Profitability Analysis
 
-Projects will be added as I complete them.
+**Tools:** PostgreSQL, Power BI
 
-### SQL
+- Analysed sales performance, revenue trends and product profitability.
+- Evaluated customer segments, regional performance and sales channels.
+- Investigated discount levels and their relationship with gross profit margins.
+- Developed an interactive Power BI dashboard.
 
-Coming soon
+[View Project 1](Project_01_Canadian_Wholesale_Sales/)
 
-### Excel
+### Project 2 – Customer Churn & Retention Analysis
 
-Coming soon
+**Tools:** PostgreSQL, Excel, Power BI
 
-### Python
+*Project documentation and files will be added soon.*
 
-Coming soon
+### Project 3 – AML Transaction Monitoring & Risk Analytics
 
-### Power BI
+**Tools:** PostgreSQL, Python, Power BI
 
-Coming soon
+*Project documentation and files will be added soon.*
 
-## Skills
+## About This Portfolio
 
-* SQL
-* Microsoft Excel
-* Python
-* Power BI
-
----
-
-This repository documents my learning journey and real-world data analytics projects.
-
+This repository showcases practical, business-focused data analytics projects, demonstrating analytical techniques, technical skills and business insights.
