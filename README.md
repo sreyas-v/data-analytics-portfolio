@@ -28,7 +28,12 @@ I am an aspiring Data Analyst focused on developing practical skills in data ana
 
 **Tools:** PostgreSQL, Excel, Power BI
 
-*Project documentation and files will be added soon.*
+- Analysed customer churn patterns across contract types, internet services and payment methods.
+- Identified high-risk customer segments and evaluated customer retention trends.
+- Assessed revenue impact and monthly charges associated with customer churn.
+- Developed interactive Power BI dashboards to highlight churn drivers and revenue at risk.
+
+[View Project 2](./Project_02_Telco_Customer_Churn_Analysis/)
 
 ### Project 3 – AML Transaction Monitoring & Risk Analytics
 
